@@ -20,7 +20,7 @@ sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "ven
 import makefun_bars  # noqa: E402
 
 TOP_K = 5
-BAND = 0.05
+BAND = 0.045  # slightly tighter band: track momentum a little closer
 MAX_IMPACT_BPS = 50
 SLIPPAGE_BPS = 150
 closes = {}
